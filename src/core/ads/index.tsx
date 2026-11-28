@@ -23,8 +23,8 @@ const ADS_ENABLED =
 
 // Ad UNIT IDs from AdMob (they contain a "/"). App IDs go in app.json instead.
 const ANDROID_UNITS = {
-  banner: "ca-app-pub-0000000000000000/0000000000",
-  interstitial: "ca-app-pub-0000000000000000/1111111111",
+  banner: "ca-app-pub-6413150713966014/8855788397",
+  interstitial: "ca-app-pub-6413150713966014/9161096060",
 };
 const IOS_UNITS = {
   banner: "ca-app-pub-6413150713966014/6507012562",
