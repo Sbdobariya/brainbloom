@@ -27,8 +27,8 @@ const ANDROID_UNITS = {
   interstitial: "ca-app-pub-0000000000000000/1111111111",
 };
 const IOS_UNITS = {
-  banner: "ca-app-pub-0000000000000000/2222222222",
-  interstitial: "ca-app-pub-0000000000000000/3333333333",
+  banner: "ca-app-pub-6413150713966014/6507012562",
+  interstitial: "ca-app-pub-6413150713966014/1254685882",
 };
 const PROD = Platform.OS === "ios" ? IOS_UNITS : ANDROID_UNITS;
 
